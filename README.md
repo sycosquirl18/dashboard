@@ -1,14 +1,14 @@
-# Friday, 27 Nov 2026
+# Saturday, 28 Nov 2026
 
-Rainy and cool in Bothell, and no Mariners game today.
+Cool and mostly dry in Bothell, and no Mariners game today.
 
 ## Weather
 
-- **Day:** Light rain, high 50°F
-- **Night:** Slight chance of light rain, then mostly cloudy; low 40°F
-- **Precipitation:** 78% day, 21% night
-- **Wind:** 0–5 mph SSW by day; 1 mph WSW tonight
-- **Wear:** Bring a raincoat or umbrella, plus a warm layer tonight.
+- **Day:** Patchy fog then partly sunny, high 49°F
+- **Night:** Cloudy, then slight chance of light rain; low 38°F
+- **Precipitation:** 0% day, 20% night
+- **Wind:** 2 mph NNE by day; 2 mph N tonight
+- **Wear:** Jacket and long pants; add a warm layer tonight, and maybe an umbrella later.
 
 ## Seattle Mariners
 
