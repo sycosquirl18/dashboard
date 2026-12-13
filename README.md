@@ -1,15 +1,12 @@
-# Friday, 11 Dec 2026
+# Saturday, 12 Dec 2026
 
-Cold and foggy tonight, and no Mariners game today.
+Cold and rainy tonight, and no Mariners game today.
 
 ## Weather
 
-- Location: Bothell, WA
-- Daytime: forecast unavailable (period already passed)
-- Tonight: Patchy fog, low 34°F
-- Precipitation: 14% chance
-- Wind: 1 mph ENE
-- Wear: Warm coat, hat and gloves; layers if heading out tonight.
+- **Day:** Mostly cloudy, high 43°F, 4% chance of precipitation, wind 2 mph SSE
+- **Night:** Light rain, low 38°F, 78% chance of precipitation, wind 2 to 12 mph SSE
+- **Wear:** Warm coat and layers; bring a raincoat or umbrella for tonight
 
 ## Seattle Mariners
 
