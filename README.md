@@ -1,15 +1,14 @@
-# Sunday, 20 Dec 2026
+# Monday, 21 Dec 2026
 
-Cold, wet and wintry in Bothell today, and no Mariners game.
+Cold and frosty in Bothell today, and no Mariners game.
 
 ## Weather
 
-- **Location:** Bothell
-- **Day:** Rain and snow, high 38°F
-- **Night:** Rain and snow, low 31°F
-- **Precipitation:** 94% day, 87% night
-- **Wind:** N 3 to 10 mph by day, W 3 to 10 mph at night
-- **Wear:** Warm coat, hat and gloves, plus waterproof shoes and an umbrella or rain jacket
+**Bothell, WA**
+
+- ☀️ Day: High 38°F, slight chance of rain and snow showers, 20% precipitation, wind 0 to 3 mph SSW
+- 🌙 Night: Low 25°F, mostly clear, 2% precipitation, wind 1 mph SSE
+- 🧥 Wear: Heavy coat, hat, gloves, and warm layers; watch for icy spots tonight.
 
 ## Seattle Mariners
 
