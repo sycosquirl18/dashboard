@@ -1,14 +1,14 @@
-# Friday, 25 Dec 2026
+# Saturday, 26 Dec 2026
 
-A cool Christmas Day in Bothell with a chance of light rain, and no Mariners game.
+A cool, rainy Saturday in Bothell, and no Mariners game.
 
 ## Weather
 
 **Bothell, WA**
 
-- 🌦️ Day: Chance of light rain then partly sunny, high near 47°F, 51% precipitation, wind S 5–8 mph
-- 🌙 Night: Mostly cloudy then chance of light rain, low around 37°F, 40% precipitation, wind ESE 5–18 mph
-- 🧥 Wear: Warm layers and a hooded rain jacket.
+- 🌧️ Day: Light rain, high near 46°F, 95% precipitation, wind SSE 10 mph (gusts to 24)
+- 🌙 Night: Light rain likely, low around 40°F, 60% precipitation, wind S 7–12 mph (gusts to 24)
+- 🧥 Wear: Waterproof hooded jacket, warm layers, and water-resistant shoes.
 
 ## Seattle Mariners
 
